@@ -1,6 +1,7 @@
 {
   "id": "com.lumora.cinema",
-  "version": "0.4.0",
-  "url": "https://raw.githubusercontent.com/ahmadhozien/Lumora-TV/master/com.lumora.cinema_0.4.0_all.ipk",
-  "sha256": "67e118b0a58fdc17182590d7e92178ae6b87ac09252806a2a0812a94969d8ded"
+  "version": "0.5.0",
+  "engine": 1,
+  "url": "https://raw.githubusercontent.com/ahmadhozien/Lumora-TV/master/com.lumora.cinema_0.5.0_all.ipk",
+  "sha256": "23d80ea1d0c1c2abfb9bc26b9689bbf73e3ff992f7e3123a4431158866253a05"
 }
